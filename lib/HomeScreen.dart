@@ -45,6 +45,16 @@ class Homescreen extends StatelessWidget {
           "https://static.toiimg.com/photo/msid-100682035/100682035.jpg?17514",
         ],
       },
+
+        {
+        "type": "Horror",
+        "posters": [
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_F1CBDaHy2NADp37YIW42StxV_Vcn8C9ruw&s",
+          "https://www.indieground.net/images/blog/2021/halloween-movieposters-01.jpg",
+          "https://rukminim2.flixcart.com/image/704/844/kvzkosw0/poster/t/p/9/medium-zombie-horror-movie-giclee-matte-finish-poster-original-imag8rjghgfuv63w.jpeg?q=90&crop=false",
+          "https://static.toiimg.com/photo/msid-100682035/100682035.jpg?17514",
+        ],
+      },
     ];
 
     return Scaffold(
@@ -148,6 +158,28 @@ class Homescreen extends StatelessWidget {
                     imageContainer((list[3]["posters"] as List)[1]),
                     imageContainer((list[3]["posters"] as List)[2]),
                     imageContainer((list[3]["posters"] as List)[3]),
+                  ],
+                ),
+              ),
+
+              SizedBox(height : 20),
+
+                 Text(
+                list[4]["type"].toString(),
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.white,
+                ),
+              ),
+              SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: Row(
+                  children: [
+                    imageContainer((list[4]["posters"] as List)[0]),
+                    imageContainer((list[4]["posters"] as List)[1]),
+                    imageContainer((list[4]["posters"] as List)[2]),
+                    imageContainer((list[4]["posters"] as List)[3]),
                   ],
                 ),
               ),
